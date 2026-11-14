@@ -93,37 +93,34 @@ source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zs
 ZSH_HIGHLIGHTING_STYLES[path]=none
 ZSH_HIGHLIGHTING_STYLES[path_prefix]=none
 
-# Activate autosuggestion
-source $(brew --prefix)/share/zsh-autosuggestions/zsh-autosuggestions.zsh
-
 # The next line updates PATH for the Google Cloud SDK.
-if [ -f '/Users/laksaneepetchngamsaeng/Downloads/google-cloud-sdk/path.zsh.inc' ]; then . '/Users/laksaneepetchngamsaeng/Downloads/google-cloud-sdk/path.zsh.inc'; fi
+if [ -f "$HOME/Downloads/google-cloud-sdk/path.zsh.inc" ]; then . "$HOME/Downloads/google-cloud-sdk/path.zsh.inc"; fi
 
 # The next line enables shell command completion for gcloud.
-if [ -f '/Users/laksaneepetchngamsaeng/Downloads/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/laksaneepetchngamsaeng/Downloads/google-cloud-sdk/completion.zsh.inc'; fi
+if [ -f "$HOME/Downloads/google-cloud-sdk/completion.zsh.inc" ]; then . "$HOME/Downloads/google-cloud-sdk/completion.zsh.inc"; fi
 
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
 # bun completions
-[ -s "/Users/laksaneepetchngamsaeng/.bun/_bun" ] && source "/Users/laksaneepetchngamsaeng/.bun/_bun"
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
 
 # bun
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
 # Created by `pipx` on 2025-04-04 13:45:46
-export PATH="$PATH:/Users/laksaneepetchngamsaeng/.local/bin"
+export PATH="$PATH:$HOME/.local/bin"
 
 # >>> abc initialize >>>
 # !! Contents within this block are managed by 'abc_setup' !!
-source "/Users/laksaneepetchngamsaeng/.local/share/abc/abc.sh"
+source "$HOME/.local/share/abc/abc.sh"
 # <<< abc initialize <<<
 
 
 #adbs for install .apk file to supernotes
-export PATH="$PATH:/Users/laksaneepetchngamsaeng/Downloads/platform-tools"
+export PATH="$PATH:$HOME/Downloads/platform-tools"
 export PATH="$HOME/.local/bin:$PATH"
 export PYENV_ROOT="$HOME/.pyenv"
 export PATH="$PYENV_ROOT/bin:$PATH"
@@ -131,8 +128,16 @@ eval "$(pyenv init --path)"
 eval "$(pyenv init -)"
 
 # Added by LM Studio CLI (lms)
-export PATH="$PATH:/Users/laksaneepetchngamsaeng/.lmstudio/bin"
+export PATH="$PATH:$HOME/.lmstudio/bin"
 # End of LM Studio CLI section
 
 
 [[ "$TERM_PROGRAM" == "kiro" ]] && . "$(kiro --locate-shell-integration-path zsh)"
+export GPG_TTY=$(tty)
+
+export PKG_CONFIG_PATH="/opt/homebrew/lib/pkgconfig:$PKG_CONFIG_PATH"
+
+
+# Added by Antigravity
+export PATH="$HOME/.antigravity/antigravity/bin:$PATH"
+eval "$(iris init zsh)"
