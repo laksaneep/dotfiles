@@ -20,7 +20,6 @@ vim.g.maplocalleader = " "
 require("lazy").setup({
   spec = {
     { import = "laksaneep.plugins" },
-    --    { import = "laksaneep.plugins.lsp" },
   },
   defaults = { lazy = false, version = false },
   checker = { enabled = true },
