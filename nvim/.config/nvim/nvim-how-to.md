@@ -15,6 +15,7 @@
 - Split window in holizontally : `space + sh`
 - Split window in vertically : `space + sv`
 - Close current split window : `space + sx`
+- Maximize / restore current split : `space + sm`
 
 - Navigate to left window : `Ctrl-h`
 - Navigate to right window : `Ctrl-l`
@@ -49,11 +50,23 @@
 
 - `space + ft` : find //TODO: , //BUG, etc.
 
-### trouble - for code actions
+### LSP - code actions (works only in files that have a language server)
 
 - `space + ca` : Open code actions
 - `space + rn` : Rename variables
 - `K` : See document
+- `gd` : Go to definition
+- `gR` : Show references
+- `gi` : Go to implementation
+- `space + d` : Show error/warning of current line
+- `[d` / `]d` : Previous / next error
+- `space + rs` : Restart LSP
+
+### trouble - list errors and todos
+
+- `space + xw` : All errors in workspace
+- `space + xd` : Errors in current file
+- `space + xt` : Todos
 
 ### oil - for open file explorer
 

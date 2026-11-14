@@ -12,7 +12,6 @@ return {
         section_separators = "",
         component_separators = "",
         icons_enabled = true,
-        d,
       },
       sections = {
         lualine_a = { "mode" },

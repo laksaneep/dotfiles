@@ -34,11 +34,8 @@ keymap.set("n", "<leader>tx", ":tabclose<CR>") -- close current tab
 keymap.set("n", "<leader>tn", ":tabn<CR>") --  go to next tab
 keymap.set("n", "<leader>tp", ":tabp<CR>") --  go to previous tab
 
--- window navigation
-keymap.set("n", "sh", "<C-w>h")
-keymap.set("n", "sk", "<C-w>k")
-keymap.set("n", "sj", "<C-w>j")
-keymap.set("n", "sl", "<C-w>l")
+-- window navigation: use Ctrl+h/j/k/l (vim-tmux-navigator)
+-- "s" is kept free for substitute.nvim
 
 -- Copy filepath to the clipboard
 vim.keymap.set("n", "<leader>fp", function()

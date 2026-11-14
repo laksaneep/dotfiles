@@ -1,6 +1,6 @@
 return {
   "szw/vim-maximizer",
   keys = {
-    { "<leader>sm", "<cmd>MazimizerToggle<CR>"}
+    { "<leader>sm", "<cmd>MaximizerToggle<CR>", desc = "Maximize/restore split" }
   } 
 }
