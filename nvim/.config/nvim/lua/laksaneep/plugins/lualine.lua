@@ -8,7 +8,7 @@ return {
     -- configure lualine with modified theme
     lualine.setup({
       options = {
-        theme = "catppuccin",
+        theme = "catppuccin-nvim",
         section_separators = "",
         component_separators = "",
         icons_enabled = true,
