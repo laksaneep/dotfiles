@@ -115,7 +115,7 @@ export PATH="$PATH:$HOME/.local/bin"
 
 # >>> abc initialize >>>
 # !! Contents within this block are managed by 'abc_setup' !!
-source "$HOME/.local/share/abc/abc.sh"
+[ -f "$HOME/.local/share/abc/abc.sh" ] && source "$HOME/.local/share/abc/abc.sh"
 # <<< abc initialize <<<
 
 
