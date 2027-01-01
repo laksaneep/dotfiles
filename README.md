@@ -57,7 +57,7 @@ My own settings for those programs, stored in this repo. Nothing here is downloa
 | `starship/` | Prompt | `~/.config/starship.toml` |
 | `tmux/` | tmux ([guide](tmux/README.md)) | `~/.tmux.conf` |
 | `wezterm/` | WezTerm | `~/.wezterm.lua` |
-| `nvim/` | Neovim ([shortcuts](nvim/.config/nvim/nvim-how-to.md)) | `~/.config/nvim/` |
+| `nvim/` | Neovim ([shortcuts](nvim/.config/nvim/README.md)) | `~/.config/nvim/` |
 
 ## Everyday use
 
