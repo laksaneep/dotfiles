@@ -50,7 +50,9 @@ return {
           map("n", "<leader>d", vim.diagnostic.open_float, "Show line diagnostics")
           map("n", "[d", function() vim.diagnostic.jump({ count = -1, float = true }) end, "Previous diagnostic")
           map("n", "]d", function() vim.diagnostic.jump({ count = 1, float = true }) end, "Next diagnostic")
-          map("n", "<leader>rs", "<cmd>LspRestart<CR>", "Restart LSP")
+          -- nvim 0.12+ has :lsp built in, older versions use :LspRestart from nvim-lspconfig
+          local restart = vim.fn.exists(":lsp") == 2 and "lsp restart" or "LspRestart"
+          map("n", "<leader>rs", "<cmd>" .. restart .. "<CR>", "Restart LSP")
         end,
       })
     end,

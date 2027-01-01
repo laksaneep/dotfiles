@@ -83,7 +83,7 @@ In the search window, `Ctrl+j` / `Ctrl+k` move down / up and `Enter` opens the f
 | `Space` `c` `a` | Show quick fixes |
 | `Space` `m` `p` | Format the file, or only the selection |
 | `Space` `l` | Run the linter |
-| `:lsp restart` `Enter` | Restart the language server if it gets stuck |
+| `Space` `r` `s` | Restart the language server if it gets stuck |
 
 ### Errors and todos
 
